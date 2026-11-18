@@ -1,4 +1,4 @@
-module core_riscv_superscalar (
+module core_riscv_ss (
     input  logic        clk,
     input  logic        rst_n,
     input  logic        cpu_enable,

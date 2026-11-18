@@ -1,8 +1,8 @@
-# RISC-V v3: 2-way In-order Superscalar Processor
+# RISC-V OoO: 2-way Out-of-Order Superscalar Processor
 
 ## Overview
 
-The first version of the core used for the SCUFF-DOS features a 2-way superscalar in-order core with dual-path forwarding and branch prediction. This README gives more into depth about the microarchitecture, the implemnetations, and motivation for designing this core. To see more details on implementation/explanation on specific design choices, check out the RISC-V v3 repository in my GitHub bio.
+The second version of the core used for the Frankenstein Computer features a 2-way superscalar OoO core. This README gives more into depth about the microarchitecture, the implemnetations, and motivation for designing this core. To see more details on implementation/explanation on specific design choices, check out the RISC-V v4 repository in my GitHub bio.
 
 ---
 
@@ -18,7 +18,7 @@ For this specific design, I chose to incorporate a bimodal saturating counter as
 
 ### Instrucion Decode
 
-Nothing much has changed from the normal 5-stage scalar pipeline from this. Both instructions are
+
 
 ---
 
@@ -33,4 +33,3 @@ Nothing much has changed from the normal 5-stage scalar pipeline from this. Both
 ## Testbenches/Verification
 
 ---
-
