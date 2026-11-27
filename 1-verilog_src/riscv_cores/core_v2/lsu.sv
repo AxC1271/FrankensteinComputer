@@ -1,4 +1,6 @@
-module lsu (
+module lsu
+    import core_pkg::*;    
+(
     input  logic        clk,
     input  logic        rst_n,
 

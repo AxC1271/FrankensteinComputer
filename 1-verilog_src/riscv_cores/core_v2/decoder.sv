@@ -1,4 +1,6 @@
-module decoder (
+module decoder 
+    import core_pkg::*;
+(
     input  logic[31:0] instruction,
 
     output logic[3:0] alu_opcode,

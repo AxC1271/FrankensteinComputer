@@ -1,4 +1,6 @@
-module branch_unit (
+module branch_unit 
+    import core_pkg::*;    
+(
     input logic [31:0] rs1_data,
     input logic [31:0] rs2_data,
     input logic branch,          

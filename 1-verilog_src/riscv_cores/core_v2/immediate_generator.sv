@@ -1,4 +1,6 @@
-module immediate_generator (
+module immediate_generator 
+    import core_pkg::*;
+(
     input  logic[31:0] instr,
     output logic[31:0] imm
 );
