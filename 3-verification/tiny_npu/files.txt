@@ -1,0 +1,3 @@
+tb_systolic_array.sv
+../../1-verilog_src/tiny_npu/pe.sv
+../../1-verilog_src/tiny_npu/systolic_array.sv

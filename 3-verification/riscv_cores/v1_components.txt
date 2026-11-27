@@ -1,0 +1,16 @@
+../../1-verilog_src/riscv_cores/core_v1/core_riscv_ss.sv
+../../1-verilog_src/riscv_cores/core_v1/alu.sv
+../../1-verilog_src/riscv_cores/core_v1/bimodal_predictor.sv
+../../1-verilog_src/riscv_cores/core_v1/branch_unit.sv
+../../1-verilog_src/riscv_cores/core_v1/control_unit.sv
+../../1-verilog_src/riscv_cores/core_v1/dispatch_unit.sv
+../../1-verilog_src/riscv_cores/core_v1/exmem_stage.sv
+../../1-verilog_src/riscv_cores/core_v1/forward_unit.sv
+../../1-verilog_src/riscv_cores/core_v1/hazard_unit.sv
+../../1-verilog_src/riscv_cores/core_v1/idex_stage.sv
+../../1-verilog_src/riscv_cores/core_v1/ifid_stage.sv
+../../1-verilog_src/riscv_cores/core_v1/immediate_generator.sv
+../../1-verilog_src/riscv_cores/core_v1/memwb_stage.sv
+../../1-verilog_src/riscv_cores/core_v1/program_counter.sv
+../../1-verilog_src/riscv_cores/core_v1/register_file.sv
+tb_corev1.sv
